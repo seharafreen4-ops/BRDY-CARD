@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday Card</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fad390);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .card {
+      background: #fff;
+      width: 350px;
+      padding: 20px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+    }
+
+    .card img {
+      width: 100px;
+      margin-bottom: 15px;
+    }
+
+    .card h1 {
+      font-size: 24px;
+      color: #ff6f61;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 16px;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    .card .footer {
+      margin-top: 15px;
+      font-weight: bold;
+      color: #222;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/744/744502.png" alt="Birthday Cake">
+    <h1>Happy Birthday, My Friend! 🎂</h1>
+    <p>
+      Wishing you a day filled with love, laughter, and endless happiness. 
+      You are not just my friend, you are family to me. May this year bring 
+      you success, good health, and all the joy your heart can hold. 
+      Let’s make this birthday unforgettable! 🎉
+    </p>
+    <div class="footer">❤️ From Your Bestie ❤️</div>
+  </div>
+
+</body>
+</html>
